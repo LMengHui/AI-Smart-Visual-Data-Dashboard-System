@@ -1,0 +1,23 @@
+# Runtime data, logs, and local credentials
+**/data/
+*.db
+*.db-*
+*.log
+*.jsonl
+.env
+.env.*
+
+# Python and packaging output
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+
+# Local probe output/scripts
+app/probe_*.py
+
+# Generated deliverables and local reference materials
+/发布/
+/截图/
+/软著材料/
